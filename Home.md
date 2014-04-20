@@ -1,1 +1,1 @@
-Welcome to the seatshare-rails wiki!
+For the moment, everything of use is stored in [the CodeIgniter version's wiki](https://github.com/stephenyeargin/seatshare-codeigniter/wiki).

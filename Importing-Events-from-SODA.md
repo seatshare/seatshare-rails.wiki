@@ -1,4 +1,4 @@
-When using the development environment (set in SODA_ENVIRONMENT), you will only have access to a few date ranges for data in the "trial database". These are the two ranges that are acceptable:
+When using the development environment (set in `SODA_ENVIRONMENT`), you will only have access to a few date ranges for data in the "trial database". These are the two ranges that are acceptable:
 
 ### NHL, NBA, NFL
 

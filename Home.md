@@ -8,6 +8,10 @@ This wiki expands upon the details found in the `README.md` file, as well as cov
 * [[Contributing]]
 * [[Deploying]]
 
+### Additional notes
+
+* [[Importing Events from SODA]]
+
 ***
 
 ## User Guide

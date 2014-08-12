@@ -1,4 +1,4 @@
-There are three primary potential revenue models for the platform.
+This is a collection of revenue ideas for the platform.
 
 ## Convenience fees on ticket payments/transfers
 
@@ -15,3 +15,13 @@ There are three primary potential revenue models for the platform.
 
 * Sports team, college or venue pays an annual fee for use of the service for their ticket-holder base
 * Offers marketing opportunities for selling additional seats
+
+## Donations from users
+
+* Users are encouraged to pay for the service as they use it.
+* Extra perks for supporters
+
+## Future mobile application has a cost
+
+* Push notifications / alerts are a premium service
+* iOS and Android application are purchased through their respective stores

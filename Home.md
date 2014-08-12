@@ -1,1 +1,24 @@
-For the moment, everything of use is stored in [the CodeIgniter version's wiki](https://github.com/stephenyeargin/seatshare-codeigniter/wiki).
+This wiki expands upon the details found in the `README.md` file, as well as covers the hosting and service connections. It is divided into the following major sections:
+
+## Technical Documentation
+
+* [[System Requirements]]
+* [[Installation]]
+* [[Scheduled Tasks]]
+* [[Contributing]]
+* [[Deploying]]
+
+***
+
+## User Guide
+
+* [[Getting Started|User-Guide:-Getting-Started]]
+
+***
+
+## Business Development
+
+* [[Brand Guidelines]]
+* [[Revenue Models]]
+* [[Ticket Payment Process]]
+* [[Premium Subscriptions]]

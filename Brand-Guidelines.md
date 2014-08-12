@@ -1,0 +1,30 @@
+## Name
+
+The name of the platform is **SeatShare** with that capitalization.
+
+* *Good:* SeatShare
+* *Bad:* Seatshare, seatshare, seat share, Seat Share
+
+## Logo
+
+| Samples |
+| ----- |
+| This is the primary logo. Use for any instance where a white background is called for. |
+| ![Primary Logo](http://seatsha.re/assets/images/seatshare.svg) |
+| This is the alternate logo. Use on a `#4963AE` solid background (unless mechanical specs call for a different fill). |
+| ![Alternate Logo](http://seatsha.re/assets/images/seatshare-inverted.svg) |
+
+### General rules
+
+* The logo should appear with an isolation area the height of the `a` that appears in the logo on all four sides.
+* Use the vector (SVG) versions of the logo when possible. Convert to high-res PNG if required by application.
+
+## Icon
+
+This icon is used for the mobile version of the platform and as the `favicon`.
+
+![Icon](http://seatsha.re/assets/images/touch-icon-iphone-retina.png)
+
+## Color
+
+The primary color for the brand is `#4963AE`, with `#FFFFFF` as the secondary.

@@ -11,8 +11,8 @@
 
 ## Testing
 
-- There is currently not a testing framework or CI repository
-- This will come with a framework rewrite for the Commerce Release
+- The application uses `Test::Unit` for basic integration and unit testing.
+- You can execute the test suite with `bundle exec rake test`
 
 ## Pull Requests
 

@@ -1,17 +1,23 @@
-# Reminder Emails
-
 The system emits two kinds of alerts on a schedule to let users know what is happening within their groups.
 
-## daily_reminders
+These tasks should be scheduled on the deployment to run at the specified intervals. You can also run them locally with MailCatcher to make sure they render properly.
+
+## Daily Reminders
+
+Sends reminders to subscribed users for today.
+
+    bundle exec rake send_reminders:daily
 
 * Scheduled every morning (CST)
-* Executed via `application/bin/daily_reminders.sh`
 * Sends a list of events for each group for that day to subscribed users (usually just one event)
 * Sends nothing if event list is empty
 
-## weekly_reminders
+## Weekly Reminders
+
+Sends reminders to subscribed users for current week (Monday - Sunday)
+
+    bundle exec rake send_reminders:weekly
 
 * Scheduled every **Monday** morning (CST)
-* Executed via `application/bin/weekly_reminders.sh`
 * Sends a list of events for each group for that week to subscribed users
 * Sends nothing if event list is empty

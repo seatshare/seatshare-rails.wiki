@@ -1,3 +1,9 @@
+## Data Sources
+
+See the [team lists](http://private.xmlteam.com/league-directory/) for the relevant keys/ids to complete the request.
+
+## Trial Data
+
 When using the development environment (set in `SODA_ENVIRONMENT`), you will only have access to a few date ranges for data in the "trial database". These are the two ranges that are acceptable:
 
 ### NHL, NBA, NFL

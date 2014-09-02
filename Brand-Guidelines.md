@@ -10,9 +10,9 @@ The name of the platform is **SeatShare** with that capitalization.
 | Samples |
 | ----- |
 | This is the primary logo. Use for any instance where a white background is called for. |
-| ![Primary Logo](http://seatsha.re/assets/images/seatshare.svg) |
+| ![Primary Logo](http://cl.ly/1j2S3W2z1e3V/seatshare.svg) |
 | This is the alternate logo. Use on a `#4963AE` solid background (unless mechanical specs call for a different fill). |
-| ![Alternate Logo](http://seatsha.re/assets/images/seatshare-inverted.svg) |
+| ![Alternate Logo](http://f.cl.ly/items/273w0p2H0j3M2Y1M1b3J/seatshare-inverted.svg) |
 
 ### General rules
 

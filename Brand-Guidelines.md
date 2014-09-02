@@ -23,7 +23,7 @@ The name of the platform is **SeatShare** with that capitalization.
 
 This icon is used for the mobile version of the platform and as the `favicon`.
 
-![Icon](http://seatsha.re/assets/images/touch-icon-iphone-retina.png)
+![Icon](http://cl.ly/image/2v411Y3e1V1M/touch-icon-iphone-retina.png)
 
 ## Color
 

@@ -2,7 +2,7 @@
 Everything in SeatShare is organized around the idea of a group. A group is a collection of users (like you!) that often purchased season tickets or receive them from a friend. Generally, a group consists of folks that you know and trust already.
 
 ## Events
-When you join or create a group, you will see a list of 'Events' for that team or venue. In most cases, these are individual games in the season ticket package. These are pre-loaded in the system for each team and venue available. Right now, we have the schedules loaded for the Nashville Predators, Belmont University's Men's Basketball and the Tennessee Titans.
+When you join or create a group, you will see a list of 'Events' for that team or venue. In most cases, these are individual games in the season ticket package. These are pre-loaded in the system for each team and venue available.
 
 ## Tickets
 This is where the most of the action with SeatShare takes place. If you hold season tickets, your first step is to add them. You can do this one of two ways:

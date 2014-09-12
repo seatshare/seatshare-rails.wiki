@@ -1,27 +1,32 @@
 This is a collection of revenue ideas for the platform.
 
-## Convenience fees on ticket payments/transfers
+### Convenience fees on ticket payments/transfers
 
-* Charge a fixed or percentage fee of the ticket when money is exchanged for a ticket
-* Fee may be charged to either the purchaser or the seller (most likely the seller)
+- Use third-party payment platforms
+- Charge a fixed or percentage fee of the ticket when money is exchanged for a ticket
+- Fee may be charged to either the purchaser or the seller (most likely the seller)
 
-## Season subscription to avoid fees
+### Season subscription to avoid fees
 
-* User avoids paying per-ticket convenience charges (for those that make several transfers)
-* Subscription is based on group size (free-mium, 3+ users, tiers?)
-* Recurring revenue (per season)
+- User avoids paying per-ticket convenience charges (for those that make several transfers)
+- Subscription is based on group size (free-mium, 3+ users, tiers?)
+- Recurring revenue (per season)
 
-## Franchise pays a fee
+### Donations from users
 
-* Sports team, college or venue pays an annual fee for use of the service for their ticket-holder base
-* Offers marketing opportunities for selling additional seats
+- Users are encouraged to pay for the service as they use it.
+- Extra perks for supporters (badge on profile, etc.)
 
-## Donations from users
+### Mobile application
 
-* Users are encouraged to pay for the service as they use it.
-* Extra perks for supporters
+- Premium add-on (sold once or with annual renewal)
+- Add a JSON API to support existing actions
+- Create an Angular+Ionic mobile app to sell in app store(s)
+- Primary feature is the ability to push notifications directly to devices when tickets are made available or requested
 
-## Future mobile application has a cost
+### Add an entity management role
 
-* Push notifications / alerts are a premium service
-* iOS and Android application are purchased through their respective stores
+- Premium service for team / venue (annual contract)
+- Allows for event statistics and to set promotions
+- Integration to purchase additional tickets through a third-party tool
+- Customizations for groups based on that entity (page templates / styling)

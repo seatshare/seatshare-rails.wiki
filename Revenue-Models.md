@@ -1,6 +1,6 @@
 This is a collection of revenue ideas for the platform.
 
-### Convenience fees on ticket payments/transfers
+### [[Convenience fees on ticket payments/transfers|Ticket Payment Process]]
 
 - Use third-party payment platforms
 - Charge a fixed or percentage fee of the ticket when money is exchanged for a ticket

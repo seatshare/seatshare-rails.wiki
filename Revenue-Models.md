@@ -12,11 +12,6 @@ This is a collection of revenue ideas for the platform.
 - Subscription is based on group size (free-mium, 3+ users, tiers?)
 - Recurring revenue (per season)
 
-### Donations from users
-
-- Users are encouraged to pay for the service as they use it.
-- Extra perks for supporters (badge on profile, etc.)
-
 ### Mobile application
 
 - Premium add-on (sold once or with annual renewal)
@@ -30,3 +25,8 @@ This is a collection of revenue ideas for the platform.
 - Allows for event statistics and to set promotions
 - Integration to purchase additional tickets through a third-party tool
 - Customizations for groups based on that entity (page templates / styling)
+
+### Donations from users
+
+- Users are encouraged to pay for the service as they use it.
+- Extra perks for supporters (badge on profile, etc.)

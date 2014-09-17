@@ -1,11 +1,23 @@
-The site is currently deployed to Heroku. You need to be added as a contributor on Heroku for the `seatshare-app` application to deploy changes. You will also need to install the [Heroku Toolbelt]().
+## Deploy to Production
 
-    $ cd /path/to/cloned/repository
-	$ heroku git:remote -a seatshare-app
-    $ git push heroku master
+The application is deployed to a Linode server via Capistrano. To deploy code to production, you first have to get your public SSH key on the server. [Open an issue](https://github.com/stephenyeargin/seatshare-rails/issues/new) with your public key to be added.
 
-You can similarly obtain the config variables for the application by running:
+After that is all set up and your changes are merged into `master`, run:
 
-    $ heroku config
+`bundle exec cap production deploy`
 
-This is useful for completing your `./config/local_env.yml` file.
+You will see the output of the deployment as it goes through the various build steps.
+
+## Deploy to Heroku
+
+For testing purposes (and for possible future expansion), we can deploy to Heroku. Deployment here involves installing the [Heroku Toolbelt](https://toolbelt.heroku.com/) and being added to the `seatshare-app` application.
+
+To connect your cloned repository to the Heroku application:
+
+`heroku git:remote -a seatshare-app`
+
+After that is complete, you can put the `master` branch to Heroku (only accepts `master`):
+
+`git push heroku master`
+
+The application is available at http://heroku.seatsha.re/

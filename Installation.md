@@ -12,6 +12,7 @@
 1. Clone the repository into your projects directory
 2. Execute `bundle install` (for required gems)
 3. Execute `bower install` (for required JS assets)
+3. `cp config/database.yml.dist config/database.yml` and input your local postgres credentials if necessary.
 3. Execute `rake db:setup` (creates the development and test database and seeds the initial data)
 4. Run `rake test` to verify that existing tests pass
 5. Run `mailcatcher` to bring up the local email transport (registration fails without it)

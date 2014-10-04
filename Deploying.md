@@ -8,6 +8,11 @@ After that is all set up and your changes are merged into `master`, run:
 
 You will see the output of the deployment as it goes through the various build steps.
 
+You will also have access to the console and database via:
+
+* `bundle exec cap production rails:console`
+* `bundle exec cap production rails:dbconsole`
+
 ## Deploy to Heroku
 
 For testing purposes (and for possible future expansion), we can deploy to Heroku. Deployment here involves installing the [Heroku Toolbelt](https://toolbelt.heroku.com/) and being added to the `seatshare-app` application.

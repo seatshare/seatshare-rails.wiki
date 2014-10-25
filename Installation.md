@@ -1,27 +1,72 @@
 ### Pre-requisites
 
-* [Bundler](http://bundler.io/) (`gem install bundler`)
-* [Bower](http://bower.io/) (`npm install bower -g`)
-* [PosgtresSQL](http://www.postgresql.org/) (`brew install postgresql`)
-* [Mailcatcher](http://mailcatcher.me) (`gem install mailcatcher`)
-* [Heroku Toolbelt](https://toolbelt.heroku.com/) (for deployment to server, reading configs)
-* An Amazon S3 bucket for ticket files (see `heroku config` for credentials)
+* [Bundler](http://bundler.io/)
+```bash
+$ gem install bundler
+```
+* [Bower](http://bower.io/)
+```bash
+$ npm install bower -g
+```
+* [PosgtresSQL](http://www.postgresql.org/)
+```bash
+$ brew install postgresql
+```
+* An Amazon S3 bucket for ticket files
  
 ### Install Steps
 
-1. Clone the repository into your projects directory
-2. Execute `bundle install` (for required gems)
-3. Execute `bower install` (for required JS assets)
-3. `cp config/database.yml.dist config/database.yml` and input your local postgres credentials if necessary.
-3. Execute `rake db:setup` (creates the development and test database and seeds the initial data)
-4. Run `rake test` to verify that existing tests pass
-5. Run `mailcatcher` to bring up the local email transport (registration fails without it)
-6. Execute `rails server` to bring up a local instance
-7. Register for an account through the normal process
+1) Clone the repository into your projects directory
+```bash
+$ git clone git@github.com:seatshare/seatshare-rails /path/to/seatshare-rails`
+```
+2) Install the required gems.
+```bash
+$ bundle install
+```
+3) Install the required JavaScript assets.
+```bash
+$ bower install
+```
+4) Create a `.env` file and add environment variables
+```bash
+$ cp .env-dist .env
+$ vim .env
+```
+5) Create a `config/database.yml` and add your PostgreSQL credentials if necessary.
+```bash
+$ cp config/database.yml.dist config/database.yml
+$ vim config/database.yml
+```
+6) Create the development and test databases and seed the initial data
+```bash
+$ rake db:setup
+```
+7) Run the Rails server to bring up the application
+```bash
+$ rails server
+```
+
+### Recommended: Run Guard
+
+[Guard](https://github.com/guard/guard) is an automated live-reload and test runner. It saves you from accidentally breaking the build as well as simplifies local development by automatically refreshing your running browser when a file changes. It is installed as part of the default development bundle.
+
+```bash
+$ guard
+``` 
+
+### Optional: Run MailCatcher
+
+[MailCatcher](http://mailcatcher.me/) is a useful tool for debugging email layout and deliverability issues. It runs by intercepting any outbound email from your development environment and sending it a web browser (typically available at http://localhost:1080/). If you provide set any value for the `USE_MAILCATCHER` environment variable, the application will route it accordingly. You will need to remember to start MailCatcher along with your application to use it.
+
+```bash
+$ gem install mailcatcher
+$ mailcatcher
+```
 
 ### Environment Variables
 
-The following are used within the application:
+You will use the [Dotenv](https://github.com/bkeepers/dotenv) as explained in step 4 above to create a `.env` file for the required environment variables in local development. The following are used within the application:
 
 * `SEATSHARE_S3_KEY` - S3 credentials to use for storing ticket files
 * `SEATSHARE_S3_SECRET` - S3 credentials to use for storing ticket files
@@ -32,10 +77,13 @@ The following are used within the application:
 * `SODA_USERNAME` - Username for SODA from XML Team
 * `SODA_PASSWORD` - Password for SODA from XML Team
 * `SODA_ENVIRONMENT` - Either `development` or `production`
-* `MANDRILL_SMTP_USER` - User identifier for Mandrill (production only)
-* `MANDRILL_SMTP_PASS` - API key for Mandrill (production only)
-* `MANDRILL_SMTP_HOST` - Hostname to use with Mandrill (production only)
-* `GOOGLE_ANALYTICS_ID` - Google Analytics profile identifier (production only)
-* `MIXPANEL_API_KEY` - API key for Mixpanel (production only)
 
-The easiest way to do this is to create a file called `config/local_env.yml` (see the example file in that directory). When configuring on Heroku, you will simply add these as configuration settings. To see the current production values, simply run `heroku config`.
+### Development Only
+* `USE_MAILCATCHER` - If set to any value, emails are routed to MailCatcher in development
+
+### Production Only
+* `MANDRILL_SMTP_USER` - User identifier for Mandrill
+* `MANDRILL_SMTP_PASS` - API key for Mandrill
+* `MANDRILL_SMTP_HOST` - Hostname to use with Mandrill
+* `GOOGLE_ANALYTICS_ID` - Google Analytics profile identifier
+* `MIXPANEL_API_KEY` - API key for Mixpanel

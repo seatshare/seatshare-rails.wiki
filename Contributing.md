@@ -1,25 +1,24 @@
 ## User Stories
 
-- GitHub Issues serve as a the primary repository for user stories, as well as bug reports
-- Future iterations will call a more robust sprint planning setup (PivotalTracker, etc.)
-- Categorize issues based on target milestone (e.g. "Working Prototype" or "Commerce Release")
-- Pull requests don't require a related issue, but make note of bugs as soon as you see them
+- [GitHub Issues](https://github.com/stephenyeargin/seatshare-rails/issues/) serve as a the primary repository for user stories, as well as bug reports.
+- Use Milestones to consolidate related tickets towards a future release plan.
+- Pull Requests do not require a related issue, but make note of bugs as soon as you see them.
 
 ## UI / UX
 
-- Use Bootstrap's built-in elements as much as possible until we have a new design and styleguide
+- Use Bootstrap's built-in components as much as possible until we have a new design and style guide.
 
 ## Testing
 
 - The application uses `Test::Unit` for basic integration and unit testing.
-- You can execute the test suite with `bundle exec rake test`
+- Use [Guard](http://guardgem.org/) to enable continuous testing within your local environment, as well as live-reload.
+- You can also execute the test suite with `bundle exec rake test`.
 
 ## Pull Requests
 
-- Avoid direct commits to master
-- Pull requests can be approved for inclusion into master by any contributor
+- Avoid direct commits to `master`, even for Hotfixes.
+- Pull requests can be approved for inclusion into master by any contributor.
 
 ## Deployment
 
-- Deploy to staging server for final sanity checks
-- Deploy to production server after pull requests are accepted
+- See [[Deploying]] wiki article.

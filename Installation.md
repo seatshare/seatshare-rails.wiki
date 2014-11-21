@@ -67,7 +67,7 @@ $ mailcatcher
 ### Environment Variables
 
 You will use the [Dotenv](https://github.com/bkeepers/dotenv) as explained in step 4 above to create a `.env` file for the required environment variables in local development. The following are used within the application:
-
+* `ADMIN_API_KEY` - Simple API key for allowing dashboard access
 * `SEATSHARE_S3_KEY` - S3 credentials to use for storing ticket files
 * `SEATSHARE_S3_SECRET` - S3 credentials to use for storing ticket files
 * `SEATSHARE_S3_BUCKET` - Bucket name to use for storing ticket files
@@ -77,6 +77,9 @@ You will use the [Dotenv](https://github.com/bkeepers/dotenv) as explained in st
 * `SODA_USERNAME` - Username for SODA from XML Team
 * `SODA_PASSWORD` - Password for SODA from XML Team
 * `SODA_ENVIRONMENT` - Either `development` or `production`
+* `TWILIO_ACCOUNT_SID` - Account identifier for Twilio
+* `TWILIO_AUTH_TOKEN` - Authentication token for Twilio
+* `TWILIO_OUTBOUND_NUMBER` - Outbound phone number for Twilio
 
 ### Development Only
 * `USE_MAILCATCHER` - If set to any value, emails are routed to MailCatcher in development

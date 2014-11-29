@@ -10,7 +10,7 @@
 
 ## Testing
 
-- The application uses `Test::Unit` for basic integration and unit testing.
+- The application uses `minitest` for basic integration and unit testing.
 - Use [Guard](http://guardgem.org/) to enable continuous testing within your local environment, as well as live-reload.
 - You can also execute the test suite with `bundle exec rake test`.
 

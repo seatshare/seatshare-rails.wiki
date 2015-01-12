@@ -7,6 +7,13 @@ The name of the platform is **SeatShare** with that capitalization.
 
 The only variant on this guideline pertains to social networks where "seatshare" has already been claimed. In those cases, use **mySeatShare**.
 
+## Domain
+
+The domain is `https://myseatshare.com`. Use the HTTPS protocol as applicable.
+
+* *Good:* https://myseatshare.com
+* *Bad:* http://seatsha.re, http://heroku.seatsha.re
+
 ## Logo
 
 | Samples |

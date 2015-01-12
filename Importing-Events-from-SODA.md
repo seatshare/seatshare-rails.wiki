@@ -4,9 +4,9 @@ See the [team lists](http://private.xmlteam.com/league-directory/) for the relev
 
 ## Trial Data
 
-When using the development environment (set in `SODA_ENVIRONMENT`), you will only have access to a few date ranges for data in the "trial database". These are the two ranges that are acceptable:
+When using the `development` environment (set in `SODA_ENVIRONMENT`), you will only have access to a few date ranges for data in the "trial database". XML Team's "Content Finder" tool can be used to verify that date should be returned. These are the two ranges that are typically acceptable for most teams in the specified league:
 
-### NHL, NBA, NFL
+### NHL, NBA, NFL, NCAA
 
 * Start Date: `2010-01-01 00:00:00 -0500`
 * End Date: `2011-01-01 00:00:00 -0500`

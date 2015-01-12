@@ -5,6 +5,8 @@ The name of the platform is **SeatShare** with that capitalization.
 * *Good:* SeatShare
 * *Bad:* Seatshare, seatshare, seat share, Seat Share
 
+The only variant on this guideline pertains to social networks where "seatshare" has already been claimed. In those cases, use *mySeatShare*
+
 ## Logo
 
 | Samples |

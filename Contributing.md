@@ -16,8 +16,8 @@
 
 ## Pull Requests
 
-- Avoid direct commits to `master`, even for Hotfixes.
-- Pull requests can be approved for inclusion into master by any contributor.
+- Pull Requests serve as the history for the evolution of the application.
+- Avoid direct commits to `master` for any significant functionality (e.g. anything more than typos or basic CSS).
 
 ## Deployment
 

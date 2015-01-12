@@ -1,3 +1,9 @@
+# Demo Video
+
+[![SeatShare Demo](http://img.youtube.com/vi/3oGvgvOwkxI/0.jpg)](http://www.youtube.com/watch?v=3oGvgvOwkxI)
+
+# Text Guide
+
 ## Groups
 Everything in SeatShare is organized around the idea of a group. A group is a collection of users (like you!) that often purchased season tickets or receive them from a friend. Generally, a group consists of folks that you know and trust already.
 

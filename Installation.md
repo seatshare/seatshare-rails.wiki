@@ -52,7 +52,7 @@ $ rails server
 [Guard](https://github.com/guard/guard) is an automated live-reload and test runner. It saves you from accidentally breaking the build as well as simplifies local development by automatically refreshing your running browser when a file changes. It is installed as part of the default development bundle.
 
 ```bash
-$ guard
+$ bundle exec guard
 ``` 
 
 ### Optional: Run MailCatcher

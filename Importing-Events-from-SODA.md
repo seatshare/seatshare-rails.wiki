@@ -15,3 +15,7 @@ When using the `development` environment (set in `SODA_ENVIRONMENT`), you will o
 
 * Start Date: `2005-01-01 00:00:00 -0500`
 * End Date: `2006-01-01 00:00:00 -0500`
+
+## File Upload
+
+The Admin section now has the ability to process a previously downloaded SODA XML file.

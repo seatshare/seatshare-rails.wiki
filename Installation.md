@@ -72,11 +72,6 @@ You will use the [Dotenv](https://github.com/bkeepers/dotenv) as explained in st
 * `SEATSHARE_S3_SECRET` - S3 credentials to use for storing ticket files
 * `SEATSHARE_S3_BUCKET` - Bucket name to use for storing ticket files
 * `SEATSHARE_S3_PUBLIC` - Public address for S3 downloads
-* `SIMPLE_FORM_API_TOKEN` - The private API token for a Simple Form instance
-* `SIMPLE_FORM_FORM_API_TOKEN` - The public API token for a Simple Form instance
-* `SODA_USERNAME` - Username for SODA from XML Team
-* `SODA_PASSWORD` - Password for SODA from XML Team
-* `SODA_ENVIRONMENT` - Either `development` or `production`
 * `TWILIO_ACCOUNT_SID` - Account identifier for Twilio
 * `TWILIO_AUTH_TOKEN` - Authentication token for Twilio
 * `TWILIO_OUTBOUND_NUMBER` - Outbound phone number for Twilio

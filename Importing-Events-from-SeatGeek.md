@@ -8,6 +8,12 @@ https://api.seatgeek.com/2/events?performers.slug=nashville-predators&venue.id=2
 
 Any other string for the `import_key` would be ignored in the import process.
 
+The seed data will not contain the correct import key for the majority of entities. Instead, run this to update the records:
+
+```bash
+$ bundle exec rake seatgeek:update_entities
+```
+
 Once in place, browse to a particular `Entity` record in ActiveAdmin and click one of the two buttons available:
 
 1. `SeatGeek Import` -- Creates a new event or updates the `start_time`, `date_tba` and `time_dba` fields.

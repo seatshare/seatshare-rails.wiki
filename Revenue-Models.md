@@ -12,6 +12,12 @@ This is a collection of revenue ideas for the platform.
 - Subscription is based on group size (free-mium, 3+ users, tiers?)
 - Recurring revenue (per season)
 
+### Affiliate Links
+
+- Services, such as SeatGeek, [allow for links to be tagged with an affiate ID](https://seatgeek.com/tba/articles/tickets-affiliate-program/)
+- People who signup through the affiliate link _and make a purchase_ will earn us a share of those sales
+- For SeatGeek pay out 50% of their revenue on the transaction, meaning if they earn $5 on the sale of a ticket, the affiliate payout would be $2.50
+
 ### Mobile application
 
 - Premium add-on (sold once or with annual renewal)

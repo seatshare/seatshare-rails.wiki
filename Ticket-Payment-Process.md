@@ -1,3 +1,5 @@
+_Brainstorming revenue ideas, not finalized for implementation._
+
 ## Overview
 
 ### Seller sets price

@@ -1,4 +1,4 @@
-_Brainstorming revenue ideas._
+_Brainstorming revenue ideas, not finalized for implementation._
 
 ### Benefits
 

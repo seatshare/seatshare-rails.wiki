@@ -44,39 +44,248 @@ The `access_token` can now be used to sign requests against the API for a partic
 
 # REST Endpoints
 
-## User Information
+## Users
 
-* `GET /api/v1/users`
-* `GET /api/v1/users?group_id=:id`
-* `GET /api/v1/users/me`
-* `PUT /api/v1/users/me`
-* `GET /api/v1/users/:id`
+### List all users
+
+Restricted to users that are mutual members of your groups.
+
+```
+GET /api/v1/users
+```
+
+### List users in a particular group
+
+Restricted to your groups.
+
+```
+GET /api/v1/users?group_id=:id
+```
+
+### Retrieve your user record
+
+```
+GET /api/v1/users/me
+```
+
+### Update your user record
+
+```
+PUT /api/v1/users/me
+```
+
+### Retrieve a user
+
+Restricted to users that are mutual members of your groups.
+
+```
+GET /api/v1/users/:id
+```
 
 ## User Aliases
 
-* `GET /api/v1/user_aliases`
-* `GET /api/v1/user_aliases/:id`
-* `PUT /api/v1/user_aliases/:id`
-* `DELETE /api/v1/user_aliases/:id`
+### List all user aliases
 
-## Group Information
+Restricted to users that are mutual members of your groups.
 
-* `GET /api/v1/groups`
-* `GET /api/v1/groups/:id`
-* `PUT /api/v1/groups/:id`
+```
+GET /api/v1/user_aliases
+```
+
+### Create a new user alias
+
+Restricted to only create user aliases for yourself.
+
+```
+POST /api/v1/user_aliases
+```
+
+### Retrieve a user alias
+
+Restricted to you and users that are mutual members of your groups.
+
+```
+GET /api/v1/user_aliases/:id
+```
+
+### Update a user alias
+
+Restricted to your user aliases.
+
+```
+PUT /api/v1/user_aliases/:id
+```
+
+### Delete a user alias
+
+Restricted to your user aliases.
+
+```
+DELETE /api/v1/user_aliases/:id
+```
+
+## Groups
+
+### List all groups
+
+Restricted to groups of which you are a member or administrator.
+
+```
+GET /api/v1/groups
+```
+
+### Retrieve a group
+
+Restricted to groups of which you are a member or administrator.
+
+```
+GET /api/v1/groups/:id
+```
+
+### Update a group
+
+Restricted to groups of which you are an administrator.
+
+```
+PUT /api/v1/groups/:id
+```
 
 ## Event Information
 
-* `GET /api/v1/events`
-* `GET /api/v1/events?show=past`
-* `GET /api/v1/events?group_id=:id`
+### List all events
 
-## Ticket Information
+Restricted to events in groups of which you are a member.
 
-* `GET /api/v1/tickets`
-* `GET /api/v1/tickets?show=past`
-* `GET /api/v1/tickets?group_id=:id`
-* `GET /api/v1/tickets?event_id=:id`
-* `GET /api/v1/ticket/:id`
-* `PUT /api/v1/ticket/:id`
-* `DELETE /api/v1/ticket/:id`
+```
+GET /api/v1/events
+```
+
+### List past events
+
+Restricted to events in groups of which you are a member.
+
+```
+GET /api/v1/events?show=past
+```
+
+### List future events
+
+Restricted to events in groups of which you are a member.
+
+```
+GET /api/v1/events?show=future
+```
+
+### Retrieve an event
+
+Restricted to events in groups of which you are a member.
+
+```
+GET /api/v1/events?group_id=:id
+```
+
+## Tickets
+
+### List all tickets
+
+Restricted to tickets in groups of which you are a member.
+
+```
+GET /api/v1/tickets
+```
+
+### List owned tickets
+
+Restricted to tickets that you created (own).
+
+```
+GET /api/v1/tickets?owner=me
+```
+
+### List assigned tickets
+
+Restricted to tickets that are assigned to you.
+
+```
+GET /api/v1/tickets?assignee=me
+```
+
+### List tickets from past events
+
+Restricted to tickets you own or are assigned.
+
+```
+GET /api/v1/tickets?show=past
+```
+
+### List tickets for future events
+
+Restricted to tickets you own or are assigned.
+
+```
+GET /api/v1/tickets?show=future
+```
+
+### List tickets for a group
+
+Restricted to groups of which you are a member.
+
+```
+GET /api/v1/tickets?group_id=:id
+```
+
+### List tickets for an event
+
+Restricted to tickets for events in groups of which you are a member.
+
+```
+GET /api/v1/tickets?event_id=:id
+```
+
+### Retrieve a ticket
+
+Restricted to tickets for events in groups of which you are a member.
+
+```
+GET /api/v1/ticket/:id
+```
+
+### Update a ticket
+
+Restricted to tickets you own or are assigned.
+
+```
+PUT /api/v1/ticket/:id
+```
+
+### Delete a ticket
+
+Restricted to tickets you own or are assigned.
+
+```
+DELETE /api/v1/ticket/:id
+```
+
+
+# Errors
+
+The API may return an error object such as the one below. You can rely on either the contents of the response or the returned HTTP status code.
+
+```json
+{
+  "error": "Not Found",
+  "error_detail": "The record you requested could not be found.",
+  "code": 404
+}
+```
+
+Below is an explanation of the potential error codes:
+
+| Code | Message      | Explanation |
+| ---- | ------------ | ----------- |
+| 400  | Bad Request  | The posted data or query provided does not pass our validation. See documentation for expected format |
+| 401  | Unauthorized | Your authentication token is invalid or has expired. |
+| 404  | Not Found    | The record you requested could not be found. |
+| 403  | Forbidden    | You are authorized, but attempting to access or change a record that you cannot. |
+| 500  | Internal Server Error | Your request caused an error in our API. This caused an alert, and we will look into fixing it. Please contact support. |
+| 503  | Service Unavailable | The API wasn't able to fulfill your request because of an outage. Please contact support. |

@@ -1,3 +1,5 @@
+_Brainstorming revenue ideas._
+
 ### Benefits
 
 * No per-ticket transaction fees, free withdrawals (to wallet service?)
@@ -5,7 +7,7 @@
 
 ### Cost
 
-* User pays $_.__ per year (to be determined).
+* User pays $20.
 * Price is determined by estimating a typical user's cost in per-ticket fees for a year and discounting that figure to make it appealing for the upgrade.
 
 ### Lapse / Cancellation

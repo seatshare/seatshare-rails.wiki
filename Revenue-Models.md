@@ -1,4 +1,4 @@
-This is a collection of revenue ideas for the platform.
+_Brainstorming revenue ideas, not finalized for implementation._
 
 ### [[Convenience fees on ticket payments/transfers|Ticket Payment Process]]
 

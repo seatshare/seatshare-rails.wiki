@@ -2,13 +2,19 @@
 
 Before you begin, ensure that your seed data has been created properly by logging into the `/admin` route.
 
-SeatGeek import is available on any `Entity` that has a correctly formatted `import_key`. For example:
+SeatGeek import is available on any `Entity` that has a correctly formatted `import_key`. For example, this will retrieve all Nashville Predators games that occur at Bridgestone Arena:
 
 ```
 https://api.seatgeek.com/2/events?performers.slug=nashville-predators&venue.id=2195
 ```
 
-Any other string for the `import_key` would be ignored in the import process.
+Alternatively, you can request all events where the Nashville Predators are the home team. For events like the Super Bowl or regional NCAA tournaments, this would import events that aren't necessarily part of the season ticket package. If a team plays at multiple home venues during the season, this is the preferred way to import their events.
+
+```
+https://api.seatgeek.com/2/events?performers[home_team].slug=nashville-predators
+```
+
+Any other non-SeatGeek URL for the `import_key` would be ignored in the import process.
 
 ## Update Seed Data
 

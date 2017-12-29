@@ -24,9 +24,4 @@ This wiki expands upon the details found in the `README.md` file, as well as cov
 
 ***
 
-## Business Development
-
-* [[Brand Guidelines]]
-* [[Revenue Models]]
-* [[Ticket Payment Process]]
-* [[Premium Subscriptions]]
+## [[Brand Guidelines]]

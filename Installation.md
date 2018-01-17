@@ -47,7 +47,7 @@ $ rails server
 
 **Note:** This documentation is incomplete.
 
-1) Bring up Docker images
+1) Bring up Docker containers
 ```bash
 docker-compose up -d
 ```

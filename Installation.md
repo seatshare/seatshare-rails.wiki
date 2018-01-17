@@ -1,16 +1,11 @@
-### Pre-requisites
+## Install Steps (Normal)
+
+### Prerequisites
 
 * [Bundler](http://bundler.io/)
-```bash
-$ gem install bundler
-```
 * [PosgtresSQL](http://www.postgresql.org/)
-```bash
-$ brew install postgresql
-```
+* [NPM](https://www.npmjs.com/get-npm)
 * An Amazon S3 bucket for ticket files
- 
-### Install Steps
 
 1) Clone the repository into your projects directory
 ```bash
@@ -22,7 +17,7 @@ $ bundle install
 ```
 3) Install the required JavaScript assets.
 ```bash
-$ bower install
+$ npm install
 ```
 4) Create a `.env` file and add environment variables
 ```bash
@@ -43,7 +38,21 @@ $ rake db:setup
 $ rails server
 ```
 
-### Recommended: Run Guard
+## Install Steps (Docker)
+
+### Prerequisites
+
+* [Docker and Compose](https://docs.docker.com/compose/install/#prerequisites)
+* An Amazon S3 bucket for ticket files
+
+**Note:** This documentation is incomplete.
+
+1) Bring up Docker images
+```bash
+docker-compose up -d
+```
+
+## Recommended: Run Guard
 
 [Guard](https://github.com/guard/guard) is an automated live-reload and test runner. It saves you from accidentally breaking the build as well as simplifies local development by automatically refreshing your running browser when a file changes. It is installed as part of the default development bundle.
 
@@ -51,7 +60,7 @@ $ rails server
 $ bundle exec guard
 ``` 
 
-### Optional: Run MailCatcher
+## Optional: Run MailCatcher
 
 [MailCatcher](http://mailcatcher.me/) is a useful tool for debugging email layout and deliverability issues. It runs by intercepting any outbound email from your development environment and sending it a web browser (typically available at http://localhost:1080/). If you provide set any value for the `USE_MAILCATCHER` environment variable, the application will route it accordingly. You will need to remember to start MailCatcher along with your application to use it.
 

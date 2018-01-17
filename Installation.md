@@ -4,10 +4,6 @@
 ```bash
 $ gem install bundler
 ```
-* [Bower](http://bower.io/)
-```bash
-$ npm install bower -g
-```
 * [PosgtresSQL](http://www.postgresql.org/)
 ```bash
 $ brew install postgresql

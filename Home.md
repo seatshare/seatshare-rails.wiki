@@ -17,6 +17,7 @@ This wiki expands upon the details found in the `README.md` file, as well as cov
 ## User Guide
 
 * [[Getting Started|User-Guide:-Getting-Started]]
+* [[CSV Imports|Importing Events via CSV]
 
 ## Content
 

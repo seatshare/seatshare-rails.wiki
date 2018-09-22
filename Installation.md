@@ -47,10 +47,27 @@ $ rails server
 
 **Note:** This documentation is incomplete.
 
-1) Bring up Docker containers
+1) Create a `.env` file and add environment variables
+```bash
+$ cp .env-dist .env
+$ vim .env
+```
+2) Create a `config/database.yml` and add your PostgreSQL credentials if necessary.
+```bash
+$ cp config/database.docker.yml config/database.yml
+```
+3) Bring up Docker containers
 ```bash
 docker-compose up -d
 ```
+4) Set up databases
+```bash
+docker exec -it seatshare-web /bin/bash
+cd /app
+bundle exec rake db:setup
+exit
+```
+5) Install npm packages (not yet documented)
 
 ## Recommended: Run Guard
 
